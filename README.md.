@@ -1,0 +1,34 @@
+Student Grade Analyzer
+Project Description
+Student Grade Analyzer is a beginner-friendly Python project that calculates students' total marks, average marks, grades, and final results.
+Features
+*Accepts student name and subject marks.
+*Calculates total marks.
+*Calculates average marks.
+*Assigns grades automatically.
+*Displays PASS or FAIL.
+*Validates marks between 0 and 100.
+*Generates a student grade report.
+Technologies Used
+*Python
+*Google Colab
+Subjects
+*Tamil
+*English
+*Mathematics
+*Science
+*Computer Science
+How to Run
+1.Download the Python file.
+2.Open it using a Python environment.
+3.Run the program.
+4.Enter the student name and subject marks.
+5.View the final report.
+Developer
+Anu
+Project Type
+Python Internship Project
+
+
+
+
